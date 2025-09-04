@@ -1,0 +1,21 @@
+body{
+    margin:left;
+}
+.chat_container{
+    background-color: #99FFFF; 
+    padding: 20px;  
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.msg{
+    background-color: aqua;
+    padding: 10px;
+    border-radius: 20px;
+
+}
+
+.msg p {
+    margin: 0;
+  }
+  
